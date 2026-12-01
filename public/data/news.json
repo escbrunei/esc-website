@@ -1,27 +1,27 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-01T07:00:14.304Z",
-  "lastSuccessfulRefresh": "2026-12-01T07:00:14.304Z",
+  "generatedAt": "2026-12-01T07:21:32.140Z",
+  "lastSuccessfulRefresh": "2026-12-01T07:21:32.140Z",
   "sources": [
     {
       "id": "deps",
       "name": "DEPS releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
       "count": 1
     },
     {
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
       "count": 10
     },
     {
@@ -36,27 +36,51 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
       "count": 20
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
-      "count": 49
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "count": 50
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:00:14.304Z",
+      "lastSuccess": "2026-12-01T07:21:32.140Z",
       "count": 30
     }
   ],
   "items": [
     {
-      "id": "bbc-business-1ld3Y0ajVyNHBkbw-0",
+      "id": "bbc-business-c5ODc2djI4bDhubw-0",
+      "region": "global",
+      "kind": "headline",
+      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T07:19:57.000Z",
+      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db3b/live/0ac557a0-ed39-11f1-99b6-a35a62fa4264.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-F5NGpweDhsMWczbw-1",
+      "region": "global",
+      "kind": "headline",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T07:16:15.000Z",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-1ld3Y0ajVyNHBkbw-2",
       "region": "global",
       "kind": "headline",
       "title": "More islanders struggling financially, report says",
@@ -68,7 +92,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-1keDE0NGdyeDRrbw-1",
+      "id": "bbc-business-1keDE0NGdyeDRrbw-3",
       "region": "global",
       "kind": "headline",
       "title": "'I should've been grieving - I was left homeless'",
@@ -80,7 +104,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-Y2luZy02NTk1MzMx-2",
+      "id": "cna-business-Y2luZy02NTk1MzMx-4",
       "region": "asean",
       "kind": "headline",
       "title": "SocGen prepares for slowdown in AI-driven data centre financing",
@@ -92,7 +116,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-ZkMDE0eXA1bWprbw-3",
+      "id": "bbc-business-ZkMDE0eXA1bWprbw-5",
       "region": "global",
       "kind": "headline",
       "title": "Christmas gift campaign to also give out blankets",
@@ -104,7 +128,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-9ydHMtNjU5NTI1MQ-4",
+      "id": "cna-business-9ydHMtNjU5NTI1MQ-6",
       "region": "asean",
       "kind": "headline",
       "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
@@ -116,7 +140,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cnbc-economy-1yaXNrcy0uaHRtbA-5",
+      "id": "cnbc-economy-1yaXNrcy0uaHRtbA-7",
       "region": "global",
       "kind": "headline",
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -128,19 +152,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-c5ODc2djI4bDhubw-6",
-      "region": "global",
-      "kind": "headline",
-      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-01T04:37:10.000Z",
-      "summary": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db3b/live/0ac557a0-ed39-11f1-99b6-a35a62fa4264.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "cna-business-LXNheS02NTk1MDg2-7",
+      "id": "cna-business-LXNheS02NTk1MDg2-8",
       "region": "asean",
       "kind": "headline",
       "title": "Exclusive-AirAsia gets improved payment terms from Petronas, airport operator, sources say",
@@ -152,7 +164,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-VuY2UtNjU5NTAyMQ-8",
+      "id": "cna-business-VuY2UtNjU5NTAyMQ-9",
       "region": "asean",
       "kind": "headline",
       "title": "Amazon's AWS unveils new software bugfinder at annual conference",
@@ -164,7 +176,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-c3RvcC02NTk0OTM2-9",
+      "id": "cna-business-c3RvcC02NTk0OTM2-10",
       "region": "asean",
       "kind": "headline",
       "title": "L3Harris blames router incompatibility in US ground stop",
@@ -176,7 +188,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-bGluZy02NTk0ODM2-10",
+      "id": "cna-business-bGluZy02NTk0ODM2-11",
       "region": "asean",
       "kind": "headline",
       "title": "Japan, Kuwait to expand joint crude oil stockpiling",
@@ -188,7 +200,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-04eDAxMnJnZWQ5bw-11",
+      "id": "bbc-business-04eDAxMnJnZWQ5bw-12",
       "region": "global",
       "kind": "headline",
       "title": "US issues rare warning over risks of doing business in China",
@@ -200,7 +212,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-jZXJuLTY1OTQ3MzY-12",
+      "id": "cna-business-jZXJuLTY1OTQ3MzY-13",
       "region": "asean",
       "kind": "headline",
       "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
@@ -212,7 +224,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-l0ZXMtNjU5NDcwMQ-13",
+      "id": "cna-business-l0ZXMtNjU5NDcwMQ-14",
       "region": "asean",
       "kind": "headline",
       "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
@@ -224,7 +236,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-hvd3MtNjU5NDQyMQ-14",
+      "id": "cna-business-hvd3MtNjU5NDQyMQ-15",
       "region": "asean",
       "kind": "headline",
       "title": "Japan manufacturing growth picks up in November, PMI shows",
@@ -236,7 +248,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-1seXdyNDM4NzFkbw-15",
+      "id": "bbc-business-1seXdyNDM4NzFkbw-16",
       "region": "global",
       "kind": "headline",
       "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
@@ -248,7 +260,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-uZ3RoLTY1OTQzMjY-16",
+      "id": "cna-business-uZ3RoLTY1OTQzMjY-17",
       "region": "asean",
       "kind": "headline",
       "title": "Japan's corporate capex accelerates in Q3 on AI-led investment strength",
@@ -260,7 +272,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-hpcHMtNjU5MzY4Ng-17",
+      "id": "cna-business-hpcHMtNjU5MzY4Ng-18",
       "region": "asean",
       "kind": "headline",
       "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
@@ -272,7 +284,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-bGlvbi02NTk0MDcx-18",
+      "id": "cna-business-bGlvbi02NTk0MDcx-19",
       "region": "asean",
       "kind": "headline",
       "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
@@ -284,7 +296,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-b3J0cy02NTk0MDIx-19",
+      "id": "cna-business-b3J0cy02NTk0MDIx-20",
       "region": "asean",
       "kind": "headline",
       "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
@@ -296,7 +308,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-BsYW4tNjU5NDAxMQ-20",
+      "id": "cna-business-BsYW4tNjU5NDAxMQ-21",
       "region": "asean",
       "kind": "headline",
       "title": "State says Chinese battery company reaches settlement over failed Michigan factory plan",
@@ -308,7 +320,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-b2F0aC02NTk0MDAx-21",
+      "id": "cna-business-b2F0aC02NTk0MDAx-22",
       "region": "asean",
       "kind": "headline",
       "title": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
@@ -320,7 +332,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-dGlvbi02NTkyNDE2-22",
+      "id": "cna-business-dGlvbi02NTkyNDE2-23",
       "region": "asean",
       "kind": "headline",
       "title": "Commentary: Sustainability chiefs are out of fashion just as green action is needed",
@@ -332,7 +344,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-b3J0cy02NTkzOTQx-23",
+      "id": "cna-business-b3J0cy02NTkzOTQx-24",
       "region": "asean",
       "kind": "headline",
       "title": "SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports",
@@ -344,7 +356,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-15MGV5NDAxZzY1bw-24",
+      "id": "bbc-business-15MGV5NDAxZzY1bw-25",
       "region": "global",
       "kind": "headline",
       "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
@@ -356,7 +368,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-V2ZzJrMTk0OXc4bw-25",
+      "id": "bbc-business-V2ZzJrMTk0OXc4bw-26",
       "region": "global",
       "kind": "headline",
       "title": "East Midlands Railway to enter public ownership in May",
@@ -368,7 +380,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-yMDMwLTY1OTM2MTY-26",
+      "id": "cna-business-yMDMwLTY1OTM2MTY-27",
       "region": "asean",
       "kind": "headline",
       "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
@@ -380,7 +392,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-LXNheS02NTkzNTg2-27",
+      "id": "cna-business-LXNheS02NTkzNTg2-28",
       "region": "asean",
       "kind": "headline",
       "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
@@ -392,7 +404,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-ZybGcyMHlubjM4bw-28",
+      "id": "bbc-business-ZybGcyMHlubjM4bw-29",
       "region": "global",
       "kind": "headline",
       "title": "Some Scots in higher council tax bands to get £100 energy payment",
@@ -404,7 +416,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-00Z25wOTI0ZWQ4bw-29",
+      "id": "bbc-business-00Z25wOTI0ZWQ4bw-30",
       "region": "global",
       "kind": "headline",
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -416,7 +428,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-Vjb25vbXkuaHRtbA-30",
+      "id": "cnbc-economy-Vjb25vbXkuaHRtbA-31",
       "region": "global",
       "kind": "headline",
       "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -428,7 +440,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-YxNzR3OTB5cjRlbw-31",
+      "id": "bbc-business-YxNzR3OTB5cjRlbw-32",
       "region": "global",
       "kind": "headline",
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -440,7 +452,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-Y3JtNHJ5Z2w0bTNv-32",
+      "id": "bbc-business-Y3JtNHJ5Z2w0bTNv-33",
       "region": "global",
       "kind": "headline",
       "title": "Should I fix my energy bill? Four things to consider as prices soar",
@@ -452,7 +464,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-p5NXhwbjBuOXBrbw-33",
+      "id": "bbc-business-p5NXhwbjBuOXBrbw-34",
       "region": "global",
       "kind": "headline",
       "title": "Are you paying too much tax? Here's how to check",
@@ -464,7 +476,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-h2ZzI3NXk5ZGU4bw-34",
+      "id": "bbc-business-h2ZzI3NXk5ZGU4bw-35",
       "region": "global",
       "kind": "headline",
       "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
@@ -476,7 +488,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-VvLXVlZGEuaHRtbA-35",
+      "id": "cnbc-economy-VvLXVlZGEuaHRtbA-36",
       "region": "global",
       "kind": "headline",
       "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
@@ -488,7 +500,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-05ZDc1eHg1eDMzbw-36",
+      "id": "bbc-business-05ZDc1eHg1eDMzbw-37",
       "region": "global",
       "kind": "headline",
       "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
@@ -500,7 +512,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-tyZWd2MjUxMzBkbw-37",
+      "id": "bbc-business-tyZWd2MjUxMzBkbw-38",
       "region": "global",
       "kind": "headline",
       "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
@@ -512,7 +524,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-JncXg0ZGwweHF2bw-38",
+      "id": "bbc-business-JncXg0ZGwweHF2bw-39",
       "region": "global",
       "kind": "headline",
       "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
@@ -524,7 +536,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-c4ZHYxMWRwMnllbw-39",
+      "id": "bbc-business-c4ZHYxMWRwMnllbw-40",
       "region": "global",
       "kind": "headline",
       "title": "Why solo dining is a rising self-care trend",
@@ -536,7 +548,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-0zdmd6bm5rZHFkbw-40",
+      "id": "bbc-business-0zdmd6bm5rZHFkbw-41",
       "region": "global",
       "kind": "headline",
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -548,7 +560,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-4MWwwZXZ6ajU0cW8-41",
+      "id": "bbc-business-4MWwwZXZ6ajU0cW8-42",
       "region": "global",
       "kind": "headline",
       "title": "Christmas market 'absolutely vital' for businesses",
@@ -560,7 +572,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-rdmcyMGpqMnIxcG8-42",
+      "id": "bbc-business-rdmcyMGpqMnIxcG8-43",
       "region": "global",
       "kind": "headline",
       "title": "Poundland closure 'big loss' for former mining town",
@@ -572,7 +584,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-BlbmRpbmcuaHRtbA-43",
+      "id": "cnbc-economy-BlbmRpbmcuaHRtbA-44",
       "region": "global",
       "kind": "headline",
       "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -584,7 +596,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-Y1eTFsOWo3ajlrbw-44",
+      "id": "bbc-business-Y1eTFsOWo3ajlrbw-45",
       "region": "global",
       "kind": "headline",
       "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
@@ -596,7 +608,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-QtZ2lmdHMuaHRtbA-45",
+      "id": "cnbc-economy-QtZ2lmdHMuaHRtbA-46",
       "region": "global",
       "kind": "headline",
       "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
@@ -608,7 +620,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-3amQ3eTRqazU4MW8-46",
+      "id": "bbc-business-3amQ3eTRqazU4MW8-47",
       "region": "global",
       "kind": "headline",
       "title": "Will new energy fixes cost more in January?",
@@ -620,7 +632,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-9teS1vaWwuaHRtbA-47",
+      "id": "cnbc-economy-9teS1vaWwuaHRtbA-48",
       "region": "global",
       "kind": "headline",
       "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
@@ -629,18 +641,6 @@
       "publishedAt": "2026-11-27T08:47:36.000Z",
       "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
       "image": "https://image.cnbcfm.com/api/v1/image/108558993-1795573681967-gettyimages-2264019212-AFP_99QN8VR.jpeg?v=1795573693&w=1920&h=1080",
-      "sourceId": "cnbc-economy"
-    },
-    {
-      "id": "cnbc-economy-VzaWRlbnQuaHRtbA-48",
-      "region": "global",
-      "kind": "headline",
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "publishedAt": "2026-11-27T06:50:38.000Z",
-      "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556424-1795181552746-gettyimages-2294015150-aditya-notitle260910_npipj.jpeg?v=1795181613&w=1920&h=1080",
       "sourceId": "cnbc-economy"
     },
     {
