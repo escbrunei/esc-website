@@ -77,7 +77,7 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     try {
       // Try the chosen model first, then free-tier fallbacks; if Google Search
       // grounding is out of free quota, retry once without it.
-      const models = [...new Set([env.MODEL, 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'].filter(Boolean))];
+      const models = [...new Set([env.MODEL, 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.5-flash', 'gemini-flash-latest'].filter(Boolean))];
       let res; let lastErr = '';
       outer: for (const model of models) {
         for (const withSearch of [true, false]) {

@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ESynC setup – copy code</title>
 <style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#fdf8ef;color:#2a1a14}header{background:#62160d;color:#FFC549;padding:1rem 1.2rem}h1{margin:0;font-size:1.2rem}main{padding:1rem 1.2rem;max-width:900px;margin:auto}button{font:inherit;font-size:1.2rem;background:#FFC549;color:#62160d;border:2px solid #62160d;border-radius:999px;padding:.8rem 1.6rem;cursor:pointer}#ok{margin-left:.8rem;color:#1f7a3a}pre{background:#fff;border:1px solid #e6d9c3;border-radius:12px;padding:1rem;overflow:auto;font-size:.75rem;max-height:60vh}</style></head>
-<body><header><h1>ESynC Worker code (version 4)</h1></header><main>
+<body><header><h1>ESynC Worker code (version 5)</h1></header><main>
 <p>Tap the button, then in Cloudflare's code editor select everything (Cmd + A) and paste (Cmd + V), then Deploy.</p>
 <p><button id="b">Copy code</button><span id="ok"></span></p>
 <pre id="c">/**
@@ -82,7 +82,7 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     try {
       // Try the chosen model first, then free-tier fallbacks; if Google Search
       // grounding is out of free quota, retry once without it.
-      const models = [...new Set([env.MODEL, &#x27;gemini-flash-latest&#x27;, &#x27;gemini-2.5-flash&#x27;, &#x27;gemini-flash-lite-latest&#x27;, &#x27;gemini-2.5-flash-lite&#x27;].filter(Boolean))];
+      const models = [...new Set([env.MODEL, &#x27;gemini-3.5-flash-lite&#x27;, &#x27;gemini-flash-lite-latest&#x27;, &#x27;gemini-3.5-flash&#x27;, &#x27;gemini-flash-latest&#x27;].filter(Boolean))];
       let res; let lastErr = &#x27;&#x27;;
       outer: for (const model of models) {
         for (const withSearch of [true, false]) {
