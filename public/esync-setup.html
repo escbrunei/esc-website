@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ESynC setup – copy code</title>
 <style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#fdf8ef;color:#2a1a14}header{background:#62160d;color:#FFC549;padding:1rem 1.2rem}h1{margin:0;font-size:1.2rem}main{padding:1rem 1.2rem;max-width:900px;margin:auto}button{font:inherit;font-size:1.2rem;background:#FFC549;color:#62160d;border:2px solid #62160d;border-radius:999px;padding:.8rem 1.6rem;cursor:pointer}#ok{margin-left:.8rem;color:#1f7a3a}pre{background:#fff;border:1px solid #e6d9c3;border-radius:12px;padding:1rem;overflow:auto;font-size:.75rem;max-height:60vh}</style></head>
-<body><header><h1>ESynC Worker code (version 2)</h1></header><main>
+<body><header><h1>ESynC Worker code (version 3)</h1></header><main>
 <p>Tap the button, then in Cloudflare's code editor select everything (Cmd + A) and paste (Cmd + V), then Deploy.</p>
 <p><button id="b">Copy code</button><span id="ok"></span></p>
 <pre id="c">/**
@@ -11,7 +11,7 @@
  * Set in Cloudflare (Worker → Settings → Variables and Secrets):
  *   GEMINI_API_KEY  (Secret)    from https://aistudio.google.com → Get API key
  *   ALLOWED_ORIGIN  (Variable)  e.g. https://escbrunei.github.io
- *   MODEL           (Variable, optional) default: gemini-3.5-flash
+ *   MODEL           (Variable, optional) first model to try; falls back to free-tier Flash models
  */
 
 const MAX_MESSAGES = 16;
@@ -80,18 +80,31 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     };
 
     try {
-      const model = env.MODEL || &#x27;gemini-3.5-flash&#x27;;
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: &#x27;POST&#x27;,
-        headers: { &#x27;Content-Type&#x27;: &#x27;application/json&#x27;, &#x27;x-goog-api-key&#x27;: env.GEMINI_API_KEY },
-        body: JSON.stringify(payload),
-      });
-      if (res.status === 429) return json({ reply: &#x27;ESynC has reached today’s free question limit. Please try again tomorrow.&#x27;, sources: [] }, 200, h);
+      // Try the chosen model first, then free-tier fallbacks; if Google Search
+      // grounding is out of free quota, retry once without it.
+      const models = [...new Set([env.MODEL, &#x27;gemini-flash-latest&#x27;, &#x27;gemini-2.5-flash&#x27;, &#x27;gemini-flash-lite-latest&#x27;, &#x27;gemini-2.5-flash-lite&#x27;].filter(Boolean))];
+      let res; let lastErr = &#x27;&#x27;;
+      outer: for (const model of models) {
+        for (const withSearch of [true, false]) {
+          const body2 = withSearch ? payload : { ...payload, tools: undefined };
+          res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+            method: &#x27;POST&#x27;,
+            headers: { &#x27;Content-Type&#x27;: &#x27;application/json&#x27;, &#x27;x-goog-api-key&#x27;: env.GEMINI_API_KEY },
+            body: JSON.stringify(body2),
+          });
+          if (res.ok) break outer;
+          const t = await res.text();
+          console.log(&#x27;Gemini error&#x27;, model, withSearch, res.status, t.slice(0, 300));
+          let st = &#x27;&#x27;; try { st = JSON.parse(t).error?.status || &#x27;&#x27;; } catch { /* ignore */ }
+          lastErr = `${res.status} ${st} (${model})`;
+          if (res.status === 401 || res.status === 403) return json({ error: `AI key problem: ${lastErr}` }, 502, h);
+          if (res.status === 404 || res.status === 400) break; // model not available, try the next one
+          // 429 / 5xx: try without search, then the next model
+        }
+      }
       if (!res.ok) {
-        const t = await res.text();
-        console.log(&#x27;Gemini error&#x27;, res.status, t);
-        let msg = &#x27;&#x27;; try { msg = JSON.parse(t).error?.status || &#x27;&#x27;; } catch { /* ignore */ }
-        return json({ error: `AI service error ${res.status}${msg ? ` ${msg}` : &#x27;&#x27;}` }, 502, h);
+        if (res.status === 429) return json({ reply: &#x27;ESynC has reached today’s free question limit. Please try again tomorrow.&#x27;, sources: [] }, 200, h);
+        return json({ error: `AI service error ${lastErr}` }, 502, h);
       }
       const data = await res.json();
       const cand = data.candidates?.[0] || {};

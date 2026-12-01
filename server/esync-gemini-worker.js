@@ -6,7 +6,7 @@
  * Set in Cloudflare (Worker → Settings → Variables and Secrets):
  *   GEMINI_API_KEY  (Secret)    from https://aistudio.google.com → Get API key
  *   ALLOWED_ORIGIN  (Variable)  e.g. https://escbrunei.github.io
- *   MODEL           (Variable, optional) default: gemini-3.5-flash
+ *   MODEL           (Variable, optional) first model to try; falls back to free-tier Flash models
  */
 
 const MAX_MESSAGES = 16;
@@ -75,18 +75,31 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     };
 
     try {
-      const model = env.MODEL || 'gemini-3.5-flash';
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
-        body: JSON.stringify(payload),
-      });
-      if (res.status === 429) return json({ reply: 'ESynC has reached today’s free question limit. Please try again tomorrow.', sources: [] }, 200, h);
+      // Try the chosen model first, then free-tier fallbacks; if Google Search
+      // grounding is out of free quota, retry once without it.
+      const models = [...new Set([env.MODEL, 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'].filter(Boolean))];
+      let res; let lastErr = '';
+      outer: for (const model of models) {
+        for (const withSearch of [true, false]) {
+          const body2 = withSearch ? payload : { ...payload, tools: undefined };
+          res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+            body: JSON.stringify(body2),
+          });
+          if (res.ok) break outer;
+          const t = await res.text();
+          console.log('Gemini error', model, withSearch, res.status, t.slice(0, 300));
+          let st = ''; try { st = JSON.parse(t).error?.status || ''; } catch { /* ignore */ }
+          lastErr = `${res.status} ${st} (${model})`;
+          if (res.status === 401 || res.status === 403) return json({ error: `AI key problem: ${lastErr}` }, 502, h);
+          if (res.status === 404 || res.status === 400) break; // model not available, try the next one
+          // 429 / 5xx: try without search, then the next model
+        }
+      }
       if (!res.ok) {
-        const t = await res.text();
-        console.log('Gemini error', res.status, t);
-        let msg = ''; try { msg = JSON.parse(t).error?.status || ''; } catch { /* ignore */ }
-        return json({ error: `AI service error ${res.status}${msg ? ` ${msg}` : ''}` }, 502, h);
+        if (res.status === 429) return json({ reply: 'ESynC has reached today’s free question limit. Please try again tomorrow.', sources: [] }, 200, h);
+        return json({ error: `AI service error ${lastErr}` }, 502, h);
       }
       const data = await res.json();
       const cand = data.candidates?.[0] || {};
