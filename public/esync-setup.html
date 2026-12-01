@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ESynC setup – copy code</title>
 <style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#fdf8ef;color:#2a1a14}header{background:#62160d;color:#FFC549;padding:1rem 1.2rem}h1{margin:0;font-size:1.2rem}main{padding:1rem 1.2rem;max-width:900px;margin:auto}button{font:inherit;font-size:1.2rem;background:#FFC549;color:#62160d;border:2px solid #62160d;border-radius:999px;padding:.8rem 1.6rem;cursor:pointer}#ok{margin-left:.8rem;color:#1f7a3a}pre{background:#fff;border:1px solid #e6d9c3;border-radius:12px;padding:1rem;overflow:auto;font-size:.75rem;max-height:60vh}</style></head>
-<body><header><h1>ESynC Worker code (version 6)</h1></header><main>
+<body><header><h1>ESynC Worker code (version 7)</h1></header><main>
 <p>Tap the button, then in Cloudflare's code editor select everything (Cmd + A) and paste (Cmd + V), then Deploy.</p>
 <p><button id="b">Copy code</button><span id="ok"></span></p>
 <pre id="c">/**
@@ -104,8 +104,11 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
         }
       }
       if (!res.ok) {
+        // Gemini unavailable here (unsupported region or no free quota):
+        // answer with Cloudflare Workers AI instead, citing the site&#x27;s official datasets.
+        if (env.AI) return json(await workersAI(env, system, msgs, body), 200, h);
         if (res.status === 429) return json({ reply: `ESynC has reached its free question limit. Please try again later. [${errs.join(&#x27; | &#x27;)}]`, sources: [] }, 200, h);
-        return json({ error: `AI service error: ${errs.join(&#x27; | &#x27;)}` }, 502, h);
+        return json({ error: `AI service error: ${errs.join(&#x27; | &#x27;)}. Tip: add a Workers AI binding named AI.` }, 502, h);
       }
       const data = await res.json();
       const cand = data.candidates?.[0] || {};
@@ -122,6 +125,32 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     }
   },
 };
+
+
+// Fallback: Cloudflare Workers AI (free daily allowance, runs on Cloudflare).
+async function workersAI(env, system, msgs, body) {
+  const messages = [{ role: &#x27;system&#x27;, content: `${system}\n\nYou cannot browse the web right now. Use the website datasets above and well-established economics knowledge. Do not invent figures, dates or sources; if you are unsure, say so and suggest checking DEPS (deps.mofe.gov.bn) or BDCB (bdcb.gov.bn).` }]
+    .concat(msgs.map((m) =&gt; ({ role: m.role === &#x27;assistant&#x27; ? &#x27;assistant&#x27; : &#x27;user&#x27;, content: m.content.slice(0, MAX_CHARS) })));
+  let reply = &#x27;&#x27;;
+  for (const model of [&#x27;@cf/meta/llama-3.3-70b-instruct-fp8-fast&#x27;, &#x27;@cf/meta/llama-3.1-8b-instruct-fast&#x27;]) {
+    try {
+      const out = await env.AI.run(model, { messages, max_tokens: 700, temperature: 0.4 });
+      reply = (out &amp;&amp; (out.response || out.result?.response) || &#x27;&#x27;).trim();
+      if (reply) break;
+    } catch (e) { console.log(&#x27;Workers AI error&#x27;, model, String(e).slice(0, 200)); }
+  }
+  if (!reply) return { reply: &#x27;Sorry, ESynC is busy right now. Please try again in a moment.&#x27;, sources: [] };
+  // Cite the official datasets that the question or answer is about.
+  const text = (msgs.map((m) =&gt; m.content).join(&#x27; &#x27;) + &#x27; &#x27; + reply).toLowerCase();
+  const sources = [];
+  for (const d of body.datasets || []) {
+    const words = String(d.indicator || &#x27;&#x27;).toLowerCase().split(/[^a-z]+/).filter((w) =&gt; w.length &gt; 4);
+    if (d.sourceUrl &amp;&amp; words.some((w) =&gt; text.includes(w)) &amp;&amp; !sources.some((x) =&gt; x.url === d.sourceUrl)) {
+      sources.push({ title: `${d.indicator} (${d.source || &#x27;official source&#x27;})`, url: d.sourceUrl });
+    }
+  }
+  return { reply, sources: sources.slice(0, 4) };
+}
 </pre></main>
 <script>
 const t=document.getElementById('c').textContent;

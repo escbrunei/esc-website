@@ -99,8 +99,11 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
         }
       }
       if (!res.ok) {
+        // Gemini unavailable here (unsupported region or no free quota):
+        // answer with Cloudflare Workers AI instead, citing the site's official datasets.
+        if (env.AI) return json(await workersAI(env, system, msgs, body), 200, h);
         if (res.status === 429) return json({ reply: `ESynC has reached its free question limit. Please try again later. [${errs.join(' | ')}]`, sources: [] }, 200, h);
-        return json({ error: `AI service error: ${errs.join(' | ')}` }, 502, h);
+        return json({ error: `AI service error: ${errs.join(' | ')}. Tip: add a Workers AI binding named AI.` }, 502, h);
       }
       const data = await res.json();
       const cand = data.candidates?.[0] || {};
@@ -117,3 +120,29 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     }
   },
 };
+
+
+// Fallback: Cloudflare Workers AI (free daily allowance, runs on Cloudflare).
+async function workersAI(env, system, msgs, body) {
+  const messages = [{ role: 'system', content: `${system}\n\nYou cannot browse the web right now. Use the website datasets above and well-established economics knowledge. Do not invent figures, dates or sources; if you are unsure, say so and suggest checking DEPS (deps.mofe.gov.bn) or BDCB (bdcb.gov.bn).` }]
+    .concat(msgs.map((m) => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: m.content.slice(0, MAX_CHARS) })));
+  let reply = '';
+  for (const model of ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/llama-3.1-8b-instruct-fast']) {
+    try {
+      const out = await env.AI.run(model, { messages, max_tokens: 700, temperature: 0.4 });
+      reply = (out && (out.response || out.result?.response) || '').trim();
+      if (reply) break;
+    } catch (e) { console.log('Workers AI error', model, String(e).slice(0, 200)); }
+  }
+  if (!reply) return { reply: 'Sorry, ESynC is busy right now. Please try again in a moment.', sources: [] };
+  // Cite the official datasets that the question or answer is about.
+  const text = (msgs.map((m) => m.content).join(' ') + ' ' + reply).toLowerCase();
+  const sources = [];
+  for (const d of body.datasets || []) {
+    const words = String(d.indicator || '').toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 4);
+    if (d.sourceUrl && words.some((w) => text.includes(w)) && !sources.some((x) => x.url === d.sourceUrl)) {
+      sources.push({ title: `${d.indicator} (${d.source || 'official source'})`, url: d.sourceUrl });
+    }
+  }
+  return { reply, sources: sources.slice(0, 4) };
+}
