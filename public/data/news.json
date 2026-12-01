@@ -1,27 +1,27 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-01T06:57:11.579Z",
-  "lastSuccessfulRefresh": "2026-12-01T06:57:11.579Z",
+  "generatedAt": "2026-12-01T07:00:14.304Z",
+  "lastSuccessfulRefresh": "2026-12-01T07:00:14.304Z",
   "sources": [
     {
       "id": "deps",
       "name": "DEPS releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 1
     },
     {
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 10
     },
     {
@@ -36,21 +36,21 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 20
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 49
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-01T06:57:11.579Z",
+      "lastSuccess": "2026-12-01T07:00:14.304Z",
       "count": 30
     }
   ],
