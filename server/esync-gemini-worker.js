@@ -90,15 +90,15 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
           if (res.ok) break outer;
           const t = await res.text();
           console.log('Gemini error', model, withSearch, res.status, t.slice(0, 300));
-          let st = ''; try { st = JSON.parse(t).error?.status || ''; } catch { /* ignore */ }
-          lastErr = `${res.status} ${st} (${model})`;
+          let st = ''; let gm = ''; try { const e = JSON.parse(t).error || {}; st = e.status || ''; gm = (e.message || '').slice(0, 160); } catch { /* ignore */ }
+          lastErr = `${res.status} ${st} (${model})${gm ? `: ${gm}` : ''}`;
           if (res.status === 401 || res.status === 403) return json({ error: `AI key problem: ${lastErr}` }, 502, h);
           if (res.status === 404 || res.status === 400) break; // model not available, try the next one
           // 429 / 5xx: try without search, then the next model
         }
       }
       if (!res.ok) {
-        if (res.status === 429) return json({ reply: 'ESynC has reached today’s free question limit. Please try again tomorrow.', sources: [] }, 200, h);
+        if (res.status === 429) return json({ reply: `ESynC has reached its free question limit. Please try again later. [${lastErr}]`, sources: [] }, 200, h);
         return json({ error: `AI service error ${lastErr}` }, 502, h);
       }
       const data = await res.json();
