@@ -1,27 +1,27 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-01T07:21:32.140Z",
-  "lastSuccessfulRefresh": "2026-12-01T07:21:32.140Z",
+  "generatedAt": "2026-12-01T07:23:41.021Z",
+  "lastSuccessfulRefresh": "2026-12-01T07:23:41.021Z",
   "sources": [
     {
       "id": "deps",
       "name": "DEPS releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 1
     },
     {
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 10
     },
     {
@@ -36,27 +36,39 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 20
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 50
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:21:32.140Z",
+      "lastSuccess": "2026-12-01T07:23:41.021Z",
       "count": 30
     }
   ],
   "items": [
     {
-      "id": "bbc-business-c5ODc2djI4bDhubw-0",
+      "id": "bbc-business-F5NGpweDhsMWczbw-0",
+      "region": "global",
+      "kind": "headline",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T07:21:56.000Z",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-c5ODc2djI4bDhubw-1",
       "region": "global",
       "kind": "headline",
       "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
@@ -65,18 +77,6 @@
       "publishedAt": "2026-12-01T07:19:57.000Z",
       "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db3b/live/0ac557a0-ed39-11f1-99b6-a35a62fa4264.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-F5NGpweDhsMWczbw-1",
-      "region": "global",
-      "kind": "headline",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-01T07:16:15.000Z",
-      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
       "sourceId": "bbc-business"
     },
     {
