@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ESynC check</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;background:#fdf8ef;color:#2a1a14}header{background:#62160d;color:#FFC549;padding:1rem 1.2rem}h1{margin:0;font-size:1.2rem}main{padding:1rem 1.2rem;max-width:760px;margin:auto}button{font:inherit;font-size:1.1rem;background:#FFC549;color:#62160d;border:2px solid #62160d;border-radius:999px;padding:.7rem 1.5rem;cursor:pointer}pre{background:#fff;border:1px solid #e6d9c3;border-radius:12px;padding:1rem;white-space:pre-wrap;font-size:.85rem}.ok{color:#1f7a3a}.bad{color:#b3261e}</style></head>
+<body><header><h1>ESynC connection check</h1></header><main>
+<p>Tap the button, then screenshot the result and send it to Claude.</p>
+<p><button id="b">Run check</button></p>
+<pre id="o">Not run yet.</pre>
+</main>
+<script>
+const URL_='https://esync.info-escbrunei.workers.dev';
+const o=document.getElementById('o'); const log=(t)=>{o.textContent+=t+'\n';};
+document.getElementById('b').onclick=async()=>{
+  o.textContent='Page origin: '+location.origin+'\nWorker: '+URL_+'\n\n';
+  // 1. Is the worker there at all?
+  try{ await fetch(URL_,{mode:'no-cors'}); log('1. Worker reachable: YES'); }
+  catch(e){ log('1. Worker reachable: NO ('+e.message+')\n→ The Worker address is wrong or the Worker is not deployed.'); return; }
+  // 2. Plain GET with CORS
+  try{ const r=await fetch(URL_); const t=await r.text(); log('2. GET: HTTP '+r.status+' → '+t.slice(0,200));
+    if(/hello world/i.test(t)) log('→ The Worker still has the Hello World code. Paste the ESynC code and Deploy.'); }
+  catch(e){ log('2. GET blocked by the browser (CORS). → The Worker is not sending permission for this website.\n   Likely the Hello World code, or the old ESynC code with a wrong ALLOWED_ORIGIN.'); }
+  // 3. Real question
+  try{ const r=await fetch(URL_,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:[{role:'user',content:'In one sentence, what is GDP?'}]})});
+    const t=await r.text(); log('3. POST: HTTP '+r.status+' → '+t.slice(0,400));
+    if(r.ok) log('\n✓ ESynC works!'); }
+  catch(e){ log('3. POST blocked by the browser (CORS) or network: '+e.message); }
+};
+</script></body></html>
