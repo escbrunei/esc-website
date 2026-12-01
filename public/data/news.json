@@ -1,27 +1,27 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-01T07:23:41.021Z",
-  "lastSuccessfulRefresh": "2026-12-01T07:23:41.021Z",
+  "generatedAt": "2026-12-01T07:27:21.094Z",
+  "lastSuccessfulRefresh": "2026-12-01T07:27:21.094Z",
   "sources": [
     {
       "id": "deps",
       "name": "DEPS releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 1
     },
     {
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 10
     },
     {
@@ -36,21 +36,21 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 20
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 50
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-01T07:23:41.021Z",
+      "lastSuccess": "2026-12-01T07:27:21.094Z",
       "count": 30
     }
   ],
@@ -62,7 +62,7 @@
       "title": "Thames Water's lenders submit last ditch rescue plan",
       "publisher": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-01T07:21:56.000Z",
+      "publishedAt": "2026-12-01T07:24:33.000Z",
       "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
       "sourceId": "bbc-business"
