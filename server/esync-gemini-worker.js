@@ -77,8 +77,8 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
     try {
       // Try the chosen model first, then free-tier fallbacks; if Google Search
       // grounding is out of free quota, retry once without it.
-      const models = [...new Set([env.MODEL, 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.5-flash', 'gemini-flash-latest'].filter(Boolean))];
-      let res; let lastErr = '';
+      const models = [...new Set([env.MODEL, 'gemini-3.5-flash-lite', 'gemini-3.5-flash'].filter(Boolean))];
+      let res; let lastErr = ''; const errs = [];
       outer: for (const model of models) {
         for (const withSearch of [true, false]) {
           const body2 = withSearch ? payload : { ...payload, tools: undefined };
@@ -92,14 +92,15 @@ ${JSON.stringify(body.datasets || []).slice(0, 20000)}`;
           console.log('Gemini error', model, withSearch, res.status, t.slice(0, 300));
           let st = ''; let gm = ''; try { const e = JSON.parse(t).error || {}; st = e.status || ''; gm = (e.message || '').slice(0, 160); } catch { /* ignore */ }
           lastErr = `${res.status} ${st} (${model})${gm ? `: ${gm}` : ''}`;
+          errs.push(`${model}${withSearch ? '+search' : ''} → ${res.status} ${st}${gm ? ` ${gm.slice(0, 90)}` : ''}`);
           if (res.status === 401 || res.status === 403) return json({ error: `AI key problem: ${lastErr}` }, 502, h);
           if (res.status === 404 || res.status === 400) break; // model not available, try the next one
           // 429 / 5xx: try without search, then the next model
         }
       }
       if (!res.ok) {
-        if (res.status === 429) return json({ reply: `ESynC has reached its free question limit. Please try again later. [${lastErr}]`, sources: [] }, 200, h);
-        return json({ error: `AI service error ${lastErr}` }, 502, h);
+        if (res.status === 429) return json({ reply: `ESynC has reached its free question limit. Please try again later. [${errs.join(' | ')}]`, sources: [] }, 200, h);
+        return json({ error: `AI service error: ${errs.join(' | ')}` }, 502, h);
       }
       const data = await res.json();
       const cand = data.candidates?.[0] || {};
