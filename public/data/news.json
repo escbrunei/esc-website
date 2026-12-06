@@ -1,7 +1,7 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-05T23:44:22.477Z",
-  "lastSuccessfulRefresh": "2026-12-05T23:44:22.477Z",
+  "generatedAt": "2026-12-06T23:45:39.555Z",
+  "lastSuccessfulRefresh": "2026-12-06T23:45:39.555Z",
   "sources": [
     {
       "id": "deps",
@@ -15,14 +15,14 @@
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-05T23:44:22.477Z",
+      "lastSuccess": "2026-12-06T23:45:39.555Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-05T23:44:22.477Z",
+      "lastSuccess": "2026-12-06T23:45:39.555Z",
       "count": 10
     },
     {
@@ -37,27 +37,159 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-05T23:44:22.477Z",
-      "count": 20
+      "lastSuccess": "2026-12-06T23:45:39.555Z",
+      "count": 8
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-05T23:44:22.477Z",
-      "count": 49
+      "lastSuccess": "2026-12-06T23:45:39.555Z",
+      "count": 50
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-05T23:44:22.477Z",
+      "lastSuccess": "2026-12-06T23:45:39.555Z",
       "count": 30
     }
   ],
   "items": [
     {
-      "id": "cna-business-YWNrcy02NjA3MDUx-0",
+      "id": "bbc-business-2MHJreDgxcXhnN28-0",
+      "region": "global",
+      "kind": "headline",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:46:09.000Z",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cnbc-economy-Y2hhbmdlcy5odG1s-1",
+      "region": "global",
+      "kind": "headline",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "publishedAt": "2026-12-06T15:06:45.000Z",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
+      "sourceId": "cnbc-economy"
+    },
+    {
+      "id": "cna-business-1hcmUtNjYwNzkzNg-2",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/blanche-says-us-investigating-nvidia-because-who-they-are-6607936",
+      "publishedAt": "2026-12-06T14:48:19.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--EPjPgVjl--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-06T144819Z_1_LYNXMPEMB509V_RTROPTP_3_USA-JUSTICE-FENTANYL.JPG?itok=dFJKHDdQ",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "bbc-business-dtMmoxajhqMmcxbw-3",
+      "region": "global",
+      "kind": "headline",
+      "title": "Business secretary warns against laws to slow AI development",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:43:37.000Z",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-txNmVxNmwxNnp5bw-4",
+      "region": "global",
+      "kind": "headline",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T12:58:27.000Z",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-Z4MjA4dmczOXl2bw-5",
+      "region": "global",
+      "kind": "headline",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T11:04:08.000Z",
+      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-vcnRzLTY2MDc2MzY-6",
+      "region": "asean",
+      "kind": "headline",
+      "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636",
+      "publishedAt": "2026-12-06T08:03:34.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--h708w5TP--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-06T080334Z_1_LYNXMPEMB5042_RTROPTP_3_JAPAN-BOJ.JPG?itok=EqD9XaEY",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "bbc-business-F5MGU1Nmo0NDJqbw-7",
+      "region": "global",
+      "kind": "headline",
+      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T07:30:21.000Z",
+      "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a930/live/69375d50-efd3-11f1-9d75-35c170d1740c.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-1seXd6MDcyOTBwbw-8",
+      "region": "global",
+      "kind": "headline",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T01:04:36.000Z",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-YxNzR6ZXpqbHZ6bw-9",
+      "region": "global",
+      "kind": "headline",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T00:57:49.000Z",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-Y0Z25yZTByanJqbw-10",
+      "region": "global",
+      "kind": "headline",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T00:04:01.000Z",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d77/live/93250ba0-ef40-11f1-ac9e-c777e43aa98b.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-YWNrcy02NjA3MDUx-11",
       "region": "asean",
       "kind": "headline",
       "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
@@ -69,7 +201,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-xMzk5LTY2MDY4MjY-1",
+      "id": "cna-business-xMzk5LTY2MDY4MjY-12",
       "region": "asean",
       "kind": "headline",
       "title": "Bitcoin down 13.8% at $41,399",
@@ -81,19 +213,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cnbc-economy-Y2hhbmdlcy5odG1s-2",
-      "region": "global",
-      "kind": "headline",
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "publishedAt": "2026-12-05T13:00:01.000Z",
-      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
-      "sourceId": "cnbc-economy"
-    },
-    {
-      "id": "bbc-business-lseTRkbmx5ZDVtbw-3",
+      "id": "bbc-business-lseTRkbmx5ZDVtbw-13",
       "region": "global",
       "kind": "headline",
       "title": "Community cafe tackles food poverty and isolation",
@@ -105,7 +225,19 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-VhdHMtNjYwNjY4Ng-4",
+      "id": "bbc-business-Z3eTQ4eXY0eHc3bw-14",
+      "region": "global",
+      "kind": "headline",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T10:59:40.000Z",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-VhdHMtNjYwNjY4Ng-15",
       "region": "asean",
       "kind": "headline",
       "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
@@ -117,7 +249,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-ncm93LTY2MDY2NjE-5",
+      "id": "cna-business-ncm93LTY2MDY2NjE-16",
       "region": "asean",
       "kind": "headline",
       "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
@@ -129,7 +261,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "bbc-business-I4Njg1eThxMTFxbw-6",
+      "id": "bbc-business-I4Njg1eThxMTFxbw-17",
       "region": "global",
       "kind": "headline",
       "title": "Thousands of toys on offer from £1 at charity sale",
@@ -141,19 +273,19 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-00Z24wazN5bDFkbw-7",
+      "id": "bbc-business-N6eHY3cjE1d3Bubw-18",
       "region": "global",
       "kind": "headline",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T02:34:15.000Z",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T03:44:06.000Z",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-cxbDByNjNucDZxbw-8",
+      "id": "bbc-business-cxbDByNjNucDZxbw-19",
       "region": "global",
       "kind": "headline",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -165,7 +297,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-s4Nzlsd3ozeGw5bw-9",
+      "id": "bbc-business-s4Nzlsd3ozeGw5bw-20",
       "region": "global",
       "kind": "headline",
       "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
@@ -177,7 +309,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-b3J1bS02NjA2MzUx-10",
+      "id": "cna-business-b3J1bS02NjA2MzUx-21",
       "region": "asean",
       "kind": "headline",
       "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
@@ -189,7 +321,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-5pbmctNjYwNjMwMQ-11",
+      "id": "cna-business-5pbmctNjYwNjMwMQ-22",
       "region": "asean",
       "kind": "headline",
       "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
@@ -201,31 +333,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-zYXlzLTY2MDYyNzY-12",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276",
-      "publishedAt": "2026-12-04T23:27:52.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--ubBubVtx--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T232948Z_2_LYNXMPEMB31Z7_RTROPTP_3_USA-TRUMP-TRUMPMEDIA.JPG?itok=rGKyQ4Mp",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-cmtldC02NjA0NTY2-13",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Commentary: Gold has taken a turn for the weird",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566",
-      "publishedAt": "2026-12-04T22:00:00.000Z",
-      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way, says Gillian Tett for the Financial Times.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--tF7oBiTE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-05-08t141124z_1_lynxmpel470r7_rtroptp_3_usa-mining-paulson.jpg?itok=MdgqhENZ",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-FnbTM0MGw4eDQxbw-14",
+      "id": "bbc-business-FnbTM0MGw4eDQxbw-23",
       "region": "global",
       "kind": "headline",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -237,7 +345,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-00Z252bnc0ODkwbw-15",
+      "id": "bbc-business-00Z252bnc0ODkwbw-24",
       "region": "global",
       "kind": "headline",
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
@@ -249,31 +357,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-9ydHMtNjYwNTk4Ng-16",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986",
-      "publishedAt": "2026-12-04T20:11:35.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--9ktforH_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-05T010622Z_2_LYNXMPEMB31QP_RTROPTP_3_ANTHROPIC-AI.JPG?itok=GU7EjmmH",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-uLXVzLTY2MDU5NzY-17",
-      "region": "asean",
-      "kind": "headline",
-      "title": "TSMC to invest additional $100 billion in US",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976",
-      "publishedAt": "2026-12-04T20:07:41.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--iMCsgJ__--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T202224Z_1_LYNXMPEMB31R5_RTROPTP_3_USA-TRUMP-TSMC.JPG?itok=uldY3KIH",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-Y0Z25yZ2R4ZXg3bw-18",
+      "id": "bbc-business-Y0Z25yZ2R4ZXg3bw-25",
       "region": "global",
       "kind": "headline",
       "title": "State pension and child maintenance sites back online after cyber-attack",
@@ -285,7 +369,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-3a2dyanJtdnl6bW8-19",
+      "id": "bbc-business-3a2dyanJtdnl6bW8-26",
       "region": "global",
       "kind": "headline",
       "title": "Race to find new home for town centre post office",
@@ -297,67 +381,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-9ydHMtNjYwNTc5Ng-20",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Honda set to name Mahito Shikama as president, Nikkei reports",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/honda-set-name-mahito-shikama-president-nikkei-reports-6605796",
-      "publishedAt": "2026-12-04T17:35:10.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--M04Xne----/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T173510Z_1_LYNXMPEMB31JD_RTROPTP_3_THAILAND-AUTOS.JPG?itok=E51bEmjE",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-vcnRzLTY2MDU3NjE-21",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Japan's Daiichi Life to deploy Anthropic's Mythos for cyber defence, Nikkei reports",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/japans-daiichi-life-deploy-anthropics-mythos-cyber-defence-nikkei-reports-6605761",
-      "publishedAt": "2026-12-04T17:09:41.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--owahSME7--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T170941Z_2_LYNXMPEMB31IW_RTROPTP_3_CHALLENGER-LTD-M-A-DAIICHI-LIFE-GRP.JPG?itok=1xQgmEvc",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-pbmdzLTY2MDU2OTE-22",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/crypto-rout-unlikely-fuel-unwind-stablecoin-treasury-holdings-6605691",
-      "publishedAt": "2026-12-04T16:26:38.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--jHfdT2yR--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T162638Z_1_LYNXMPEMB31GF_RTROPTP_3_FINTECH-CRYPTO.JPG?itok=6LMhdUeE",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-aGlnaC02NjA1Njc2-23",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-6605676",
-      "publishedAt": "2026-12-04T16:20:52.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--6ZKlocne--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T162052Z_1_LYNXMPEMB31G7_RTROPTP_3_ORACLE-RESULTS.JPG?itok=hUteo64k",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-LXNheS02NjA1Njgx-24",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/bank-england-urged-lenders-upgrade-quantum-security-soon-possible-sources-say-6605681",
-      "publishedAt": "2026-12-04T16:18:47.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--pBjWsi9R--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T180441Z_2_LYNXMPEMB31G6_RTROPTP_3_BRITAIN-BOE.JPG?itok=dKLEkdWm",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cnbc-economy-ci0yMDI2LS5odG1s-25",
+      "id": "cnbc-economy-ci0yMDI2LS5odG1s-27",
       "region": "global",
       "kind": "headline",
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -369,19 +393,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "cna-business-LXVzZS02NjA1NjI2-26",
-      "region": "asean",
-      "kind": "headline",
-      "title": "New York Times to shut down APIs to protect content from unauthorized use",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626",
-      "publishedAt": "2026-12-04T15:49:09.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--6ZwBKOq_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T220806Z_2_LYNXMPEMB31EL_RTROPTP_3_USA-TRUMP-NEW-YORK-TIMES.JPG?itok=juzY_kuW",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-2NGducjZrcDNlZW8-27",
+      "id": "bbc-business-2NGducjZrcDNlZW8-28",
       "region": "global",
       "kind": "headline",
       "title": "How much do you spend on a Secret Santa present?",
@@ -391,18 +403,6 @@
       "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ab/live/8d6699e0-ef36-11f1-99b6-a35a62fa4264.jpg",
       "sourceId": "bbc-business"
-    },
-    {
-      "id": "cna-business-51dHMtNjYwNTU3MQ-28",
-      "region": "asean",
-      "kind": "headline",
-      "title": "EU antitrust chief Ribera backs digital tax on Big Tech, calls it 'peanuts'",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-6605571",
-      "publishedAt": "2026-12-04T15:28:09.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--t4Xlnd8m--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T165946Z_5_LYNXMPEMB31CW_RTROPTP_3_EU-COMMISSION.JPG?itok=gC6QqON8",
-      "sourceId": "cna-business"
     },
     {
       "id": "bbc-business-V5NGpnenA4bjNtbw-29",
@@ -417,31 +417,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-b3J0cy02NjA1NDIx-30",
-      "region": "asean",
-      "kind": "headline",
-      "title": "YouTube discusses opening ad sales to outside firms, The Information reports",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/youtube-discusses-opening-ad-sales-outside-firms-information-reports-6605421",
-      "publishedAt": "2026-12-04T14:30:24.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--BikB9d0Z--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-04T143024Z_1_LYNXMPEMB318U_RTROPTP_3_GOOGLE-RESULTS.JPG?itok=p9fvDfvo",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-9ydHMtNjYwNTM4Ng-31",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-6605386",
-      "publishedAt": "2026-12-04T14:20:29.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--v3H7O8kP--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T230622Z_2_LYNXMPEMB317I_RTROPTP_3_NVIDIA-CEO-MELLANOX.JPG?itok=K7qAtWPT",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cnbc-economy-ZWxsLW9mZi5odG1s-32",
+      "id": "cnbc-economy-ZWxsLW9mZi5odG1s-30",
       "region": "global",
       "kind": "headline",
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -453,19 +429,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "cna-business-dWFuZy02NjA1MzUx-33",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Trump says told Republicans to do what they want to do on Nvidia's Huang",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/trump-says-told-republicans-do-what-they-want-do-nvidias-huang-6605351",
-      "publishedAt": "2026-12-04T13:56:39.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--ruEJloZc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T172549Z_3_LYNXMPEMB314K_RTROPTP_3_NVIDIA-CEO-CONGRESS-REPUBLICANS.JPG?itok=oblX0ADa",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-k0Z25seXBlNmc4bw-34",
+      "id": "bbc-business-k0Z25seXBlNmc4bw-31",
       "region": "global",
       "kind": "headline",
       "title": "Wall Street to launch all-night share trading",
@@ -477,7 +441,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-bWVldGluZy5odG1s-35",
+      "id": "cnbc-economy-bWVldGluZy5odG1s-32",
       "region": "global",
       "kind": "headline",
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -489,7 +453,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-1ycmduN2syOXdkbw-36",
+      "id": "bbc-business-1ycmduN2syOXdkbw-33",
       "region": "global",
       "kind": "headline",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -501,7 +465,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-J4MjB3dnhwa2swbw-37",
+      "id": "bbc-business-J4MjB3dnhwa2swbw-34",
       "region": "global",
       "kind": "headline",
       "title": "Designer Sir Paul Smith pledges estate to foundation",
@@ -513,7 +477,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-tqMDVuOXA0djNtbw-38",
+      "id": "bbc-business-tqMDVuOXA0djNtbw-35",
       "region": "global",
       "kind": "headline",
       "title": "OECD upgrades UK growth outlook but says inflation risks remain",
@@ -525,19 +489,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-JxNXZ5d3dnOTcxbw-39",
-      "region": "global",
-      "kind": "headline",
-      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T11:44:26.000Z",
-      "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-c1eTEyMjYyeTVubw-40",
+      "id": "bbc-business-c1eTEyMjYyeTVubw-36",
       "region": "global",
       "kind": "headline",
       "title": "Bitcoin hits two-year low over AI encryption fears",
@@ -549,7 +501,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-xscy1nYXAuaHRtbA-41",
+      "id": "cnbc-economy-xscy1nYXAuaHRtbA-37",
       "region": "global",
       "kind": "headline",
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
@@ -561,103 +513,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-04Njh2amw5NTAybw-42",
-      "region": "global",
-      "kind": "headline",
-      "title": "Who are the winners and losers from the Scottish Budget?",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T06:26:00.000Z",
-      "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "cnbc-economy-ZsYXRpb24uaHRtbA-43",
-      "region": "global",
-      "kind": "headline",
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "publishedAt": "2026-12-04T06:03:37.000Z",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080",
-      "sourceId": "cnbc-economy"
-    },
-    {
-      "id": "bbc-business-03NDJ3eGw0OXAxbw-44",
-      "region": "global",
-      "kind": "headline",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T01:51:56.000Z",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-duNzBkbHhuMzF2bw-45",
-      "region": "global",
-      "kind": "headline",
-      "title": "Why people see totally different social media comments",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T00:14:54.000Z",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-hlMzl4d3EwcTM1bw-46",
-      "region": "global",
-      "kind": "headline",
-      "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T00:09:49.000Z",
-      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "cnbc-economy-jdGF0aW9uLmh0bWw-47",
-      "region": "global",
-      "kind": "headline",
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "publishedAt": "2026-12-03T21:28:10.000Z",
-      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080",
-      "sourceId": "cnbc-economy"
-    },
-    {
-      "id": "bbc-business-twZHd5eGcwbm43bw-48",
-      "region": "global",
-      "kind": "headline",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03.000Z",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-IyMHZ6bGdxMno1bw-49",
-      "region": "global",
-      "kind": "headline",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T17:49:22.000Z",
-      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bdcb-press-5YjY3NDdkc2RrNGI-50",
+      "id": "bdcb-press-5YjY3NDdkc2RrNGI-38",
       "region": "brunei",
       "kind": "official",
       "title": "Muzakarah Syariah Kewangan Islam 2026",
@@ -669,7 +525,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "the-scoop-LXRlc3QtZHJpdmVz-51",
+      "id": "the-scoop-LXRlc3QtZHJpdmVz-39",
       "region": "brunei",
       "kind": "headline",
       "title": "Proton e.MAS showroom opens in Gadong, offering first Brunei test drives",
@@ -681,7 +537,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "bdcb-press-2M2NzeW1xM2Y2NTU-52",
+      "id": "bdcb-press-2M2NzeW1xM2Y2NTU-40",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of BDCB Islamic Bills 275th Series",
@@ -693,7 +549,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-wOWticm16eXY5ZzY-53",
+      "id": "bdcb-press-wOWticm16eXY5ZzY-41",
       "region": "brunei",
       "kind": "official",
       "title": "BDCB Alert List Update",
@@ -705,7 +561,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "the-scoop-aHJlZS1pbmZhbnRz-54",
+      "id": "the-scoop-aHJlZS1pbmZhbnRz-42",
       "region": "brunei",
       "kind": "headline",
       "title": "Brunei confirms eight measles cases, including three infants",
@@ -717,7 +573,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "the-scoop-uZy1pbi1icnVuZWk-55",
+      "id": "the-scoop-uZy1pbi1icnVuZWk-43",
       "region": "brunei",
       "kind": "headline",
       "title": "Heavyweight charm: Sumo legend Hakuho Sho steps into the ring in Brunei",
@@ -729,7 +585,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "the-scoop-aWxpdHktZWFzaWVy-56",
+      "id": "the-scoop-aWxpdHktZWFzaWVy-44",
       "region": "brunei",
       "kind": "headline",
       "title": "From hospital halls to adaptive sports: How Toyota’s tech can make everyday mobility easier",
@@ -741,7 +597,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "the-scoop-lZ2EtY2Fybml2YWw-57",
+      "id": "the-scoop-lZ2EtY2Fybml2YWw-45",
       "region": "brunei",
       "kind": "headline",
       "title": "XPENG showcases electric vehicle lineup at BIBD Mega Carnival",
@@ -753,7 +609,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "bdcb-press-oY3Rwejh2bm1qYjA-58",
+      "id": "bdcb-press-oY3Rwejh2bm1qYjA-46",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of BDCB Islamic Bills 274th Series",
@@ -765,7 +621,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "the-scoop-YW5kLW5ldy1ob21l-59",
+      "id": "the-scoop-YW5kLW5ldy1ob21l-47",
       "region": "brunei",
       "kind": "headline",
       "title": "BYD 100 Hours Sale: Stand a chance to win travel tickets, travel allowance and even a brand new home",
@@ -777,7 +633,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "bdcb-press-5MnZlaGh0NTlqcnE-60",
+      "id": "bdcb-press-5MnZlaGh0NTlqcnE-48",
       "region": "brunei",
       "kind": "official",
       "title": "Brunei Darussalam Islamic Finance (BDIF) Symposium 2026",
@@ -789,7 +645,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-yMTk1NG0wYjlrcTk-61",
+      "id": "bdcb-press-yMTk1NG0wYjlrcTk-49",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of BDCB Islamic Bills 273rd Series",
@@ -801,7 +657,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "the-scoop-1tYXJrZXRwbGFjZQ-62",
+      "id": "the-scoop-1tYXJrZXRwbGFjZQ-50",
       "region": "brunei",
       "kind": "headline",
       "title": "Brunei’s stock exchange: Building a market, not just a marketplace",
@@ -813,7 +669,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "the-scoop-ZGVyLW9uZS1yb29m-63",
+      "id": "the-scoop-ZGVyLW9uZS1yb29m-51",
       "region": "brunei",
       "kind": "headline",
       "title": "TAIB Group Showcase brings financial, takaful and travel offerings under one roof",
@@ -825,7 +681,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "the-scoop-b2NpYWwtY2hhbmdl-64",
+      "id": "the-scoop-b2NpYWwtY2hhbmdl-52",
       "region": "brunei",
       "kind": "headline",
       "title": "Beyond the podium: How para athletes Lê Văn Công and Muhammad Ammar are driving social change",
@@ -837,7 +693,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "bdcb-press-tcTE2OTY2OW5zc2I-65",
+      "id": "bdcb-press-tcTE2OTY2OW5zc2I-53",
       "region": "brunei",
       "kind": "official",
       "title": "Business Sentiment Index (BSI) For Brunei Darussalam for September 2026",
@@ -849,7 +705,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "the-scoop-ZW50LW1vYmlsaXR5-66",
+      "id": "the-scoop-ZW50LW1vYmlsaXR5-54",
       "region": "brunei",
       "kind": "headline",
       "title": "XPENG makes Brunei debut, bringing new era of intelligent mobility",
@@ -861,7 +717,7 @@
       "sourceId": "the-scoop"
     },
     {
-      "id": "bdcb-press-wanF0NHI2YTM4dzE-67",
+      "id": "bdcb-press-wanF0NHI2YTM4dzE-55",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of Brunei Darussalam Government Sukuk Al-Ijarah Securities 266th Series",
@@ -873,7 +729,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-4c2Z3amJydnlnNDY-68",
+      "id": "bdcb-press-4c2Z3amJydnlnNDY-56",
       "region": "brunei",
       "kind": "official",
       "title": "Withdrawal of Approval of Beep Digital Solutions Sdn Bhd as a Payment System Operator",
@@ -885,7 +741,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-2MDE0aHc0c2ZrMHk-69",
+      "id": "bdcb-press-2MDE0aHc0c2ZrMHk-57",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of BDCB Islamic Bills 272nd Series",
@@ -897,7 +753,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "deps-bWluZ2d1LWtlZHVh-70",
+      "id": "deps-bWluZ2d1LWtlZHVh-58",
       "region": "brunei",
       "kind": "official",
       "title": "19 Oktober 2026 – Kajian Tenaga Kerja (KTK) Minggu Kedua",
