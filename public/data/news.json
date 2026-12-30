@@ -1,7 +1,7 @@
 {
   "sample": false,
-  "generatedAt": "2026-12-29T04:37:06.659Z",
-  "lastSuccessfulRefresh": "2026-12-29T04:37:06.659Z",
+  "generatedAt": "2026-12-30T03:26:41.351Z",
+  "lastSuccessfulRefresh": "2026-12-30T03:26:41.351Z",
   "sources": [
     {
       "id": "deps",
@@ -15,14 +15,14 @@
       "id": "bdcb-press",
       "name": "BDCB press releases",
       "ok": true,
-      "lastSuccess": "2026-12-29T04:37:06.659Z",
+      "lastSuccess": "2026-12-30T03:26:41.351Z",
       "count": 10
     },
     {
       "id": "the-scoop",
       "name": "The Scoop",
       "ok": true,
-      "lastSuccess": "2026-12-29T04:37:06.659Z",
+      "lastSuccess": "2026-12-30T03:26:41.351Z",
       "count": 8
     },
     {
@@ -37,27 +37,291 @@
       "id": "cna-business",
       "name": "CNA Business",
       "ok": true,
-      "lastSuccess": "2026-12-29T04:37:06.659Z",
+      "lastSuccess": "2026-12-30T03:26:41.351Z",
       "count": 20
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "ok": true,
-      "lastSuccess": "2026-12-29T04:37:06.659Z",
-      "count": 45
+      "lastSuccess": "2026-12-30T03:26:41.351Z",
+      "count": 44
     },
     {
       "id": "cnbc-economy",
       "name": "CNBC Economy",
       "ok": true,
-      "lastSuccess": "2026-12-29T04:37:06.659Z",
+      "lastSuccess": "2026-12-30T03:26:41.351Z",
       "count": 30
     }
   ],
   "items": [
     {
-      "id": "cna-business-1iZXItNjc0MDY3MQ-0",
+      "id": "bbc-business-czZGQ4Mjk3MWpnbw-0",
+      "region": "global",
+      "kind": "headline",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T03:24:29.000Z",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-hdG9yLTY3NDIzNzE-1",
+      "region": "asean",
+      "kind": "headline",
+      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+      "publishedAt": "2026-12-30T03:02:52.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--FqdQrNVt--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T030925Z_1_LYNXMPEMBT052_RTROPTP_3_TECH-SOUTHKOREA-5G-ROBOT.JPG?itok=2-CoSbLO",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-b3J0cy02NzQyMzMx-2",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+      "publishedAt": "2026-12-30T02:52:48.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--KuvnDNv7--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T025248Z_2_LYNXMPEMBT04F_RTROPTP_3_USA-STOCKS.JPG?itok=8IYsu9Yr",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-J1dHMtNjc0MjI3Ng-3",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
+      "publishedAt": "2026-12-30T02:07:00.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--IlCFW8KE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T021026Z_2_LYNXMPEMBT03A_RTROPTP_3_HKEX-TRADING.JPG?itok=cdw0Dfam",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-0aWVzLTY3NDIyNjY-4",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-6742266",
+      "publishedAt": "2026-12-30T02:01:38.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--1NUPxJr9--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T020034Z_1_LYNXMPEMBT031_RTROPTP_3_SYRIA-SAUDI-ARAMCO.JPG?itok=QWWExnyl",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "bbc-business-FkcjExazRnZTgybw-5",
+      "region": "global",
+      "kind": "headline",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:40:10.000Z",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-NhbHMtNjc0MjE4Ng-6",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Goodman-Digital Realty venture disappointed by NEXTDC response to board, asset proposals",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/goodman-digital-realty-venture-disappointed-nextdc-response-board-asset-proposals-6742186",
+      "publishedAt": "2026-12-30T00:15:02.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--dkFERMId--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T001502Z_2_LYNXMPEMBT00D_RTROPTP_3_GOODMANGROUP-NEXTDC-OFFER.JPG?itok=HuWIz1jW",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-9uYWwtNjc0MjEwNg-7",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
+      "publishedAt": "2026-12-29T22:11:31.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--qrQ2XGrb--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T221131Z_2_LYNXMPEMBS1GO_RTROPTP_3_USA-TRUMP-TRUTH-SOCIAL-RULING.JPG?itok=Ji7zQrU3",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-VhbHMtNjc0MTk2MQ-8",
+      "region": "asean",
+      "kind": "headline",
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinbase-stock-perpetuals-6741961",
+      "publishedAt": "2026-12-29T20:18:35.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--2sc8Ey8O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T202056Z_3_LYNXMPEMBS1C6_RTROPTP_3_KALSHI-MASSACHUSETTS-LAWSUIT.JPG?itok=Qs8OJJGZ",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-N0ZWQtNjc0MTkzNg-9",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Slovak government office hit by cyberattack, basic services unaffected",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936",
+      "publishedAt": "2026-12-29T19:44:24.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--uZVBiokX--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T194424Z_1_LYNXMPEMBS1BP_RTROPTP_3_SLOVAKIA-HUNGARY.JPG?itok=pOF7y2D1",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "bbc-business-E5OTl5OGV6a3h4bw-10",
+      "region": "global",
+      "kind": "headline",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:18:28.000Z",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-0aW9uLTY3NDE3NzE-11",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771",
+      "publishedAt": "2026-12-29T16:16:00.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--XEEcuXMQ--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T172210Z_3_LYNXMPEMBS14W_RTROPTP_3_ANTHROPIC-SAFETY.JPG?itok=Ssg4Gli8",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-c2F5cy02NzQxNjQ2-12",
+      "region": "asean",
+      "kind": "headline",
+      "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
+      "publishedAt": "2026-12-29T14:41:09.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--CXAze_R0--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T160255Z_2_LYNXMPEMBS0YA_RTROPTP_3_FINTECH-CRYPTO.JPG?itok=1wQUr5Iz",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-yaW5nLTY3NDE2NTY-13",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
+      "publishedAt": "2026-12-29T14:41:01.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--I9prXA0I--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T162818Z_3_LYNXMPEMBS0Y7_RTROPTP_3_HEALTH-CORONAVIRUS-JAPAN-FACTORIES.JPG?itok=3wLXBhbV",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-ZWFjaC02NzQxNjAx-14",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+      "publishedAt": "2026-12-29T14:21:00.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--9mIP9IgQ--/c_crop,h_450,w_800,x_0,y_41/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T221309Z_3_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=xG4OZO79",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-VhdHMtNjc0MTM5MQ-15",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Three Dutch banks limit service due to cybersecurity threats",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391",
+      "publishedAt": "2026-12-29T12:00:22.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--semxLcS9--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T160223Z_2_LYNXMPEMBS0R3_RTROPTP_3_NETHERLANDS-CYBER-BANKS.JPG?itok=Z-Ry_chv",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-cmlkZS02NzQwNDg2-16",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Dollar pauses after rally as investors take Cuba strike in stride",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
+      "publishedAt": "2026-12-29T09:51:04.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--X3kFNlpe--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T010313Z_1_LYNXMPEMBS01Q_RTROPTP_3_GLOBAL-FOREX.JPG?itok=xUpA0RSC",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-zaG93LTY3NDExMzE-17",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Petronas Chemicals' plan for plastics recycling plant stalls, documents show",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/petronas-chemicals-plan-plastics-recycling-plant-stalls-documents-show-6741131",
+      "publishedAt": "2026-12-29T09:40:11.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--1nUzjpwK--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T094011Z_2_LYNXMPEMBS0JH_RTROPTP_3_PETRONAS-RESULTS.JPG?itok=XdjGpRGN",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-dGFnZS02NzM5ODEx-18",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Standard Chartered restores online, mobile banking after month's second outage",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+      "publishedAt": "2026-12-29T09:00:29.000Z",
+      "summary": "Investigations so far had found the issue was not cybersecurity-related, said Standard Chartered in a statement.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--_TVz6SMG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T134728Z_3_LYNXMPEMBR10R_RTROPTP_3_SINGAPORE-BUSINESS.JPG?itok=QMISJ0CK",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "cna-business-zYXlzLTY3NDEwMDE-19",
+      "region": "asean",
+      "kind": "headline",
+      "title": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says",
+      "publisher": "CNA",
+      "url": "https://www.channelnewsasia.com/business/nissan-recall-more-196000-us-vehicles-over-rearview-camera-glitch-nhtsa-says-6741001",
+      "publishedAt": "2026-12-29T08:15:01.000Z",
+      "summary": "",
+      "image": "https://dam.mediacorp.sg/image/upload/s--QjDSUdlG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T163734Z_3_LYNXMPEMBS0ER_RTROPTP_3_AUTOSHOW-LA.JPG?itok=AeR5eYt3",
+      "sourceId": "cna-business"
+    },
+    {
+      "id": "bbc-business-M0Z256MHo1Mmprbw-20",
+      "region": "global",
+      "kind": "headline",
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T07:10:17.000Z",
+      "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/764e/live/2dbc1170-ffa6-11f1-ac92-95e673322aa2.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "bbc-business-drZ2cwNWtwZGRtbw-21",
+      "region": "global",
+      "kind": "headline",
+      "title": "Cost of living increases debt concerns",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T06:28:44.000Z",
+      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg",
+      "sourceId": "bbc-business"
+    },
+    {
+      "id": "cna-business-1iZXItNjc0MDY3MQ-22",
       "region": "asean",
       "kind": "headline",
       "title": "Hong Kong home prices ease for a second month in November",
@@ -69,7 +333,7 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-vdW5kLTY3NDA1MzY-1",
+      "id": "cna-business-vdW5kLTY3NDA1MzY-23",
       "region": "asean",
       "kind": "headline",
       "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
@@ -81,163 +345,19 @@
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-idXRzLTY3NDA1MjE-2",
+      "id": "cna-business-MtMTYtNjc0MDUyMQ-24",
       "region": "asean",
       "kind": "headline",
-      "title": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
+      "title": "Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%",
       "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-in-hong-kong-debuts-6740521",
+      "url": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong-debut-kunlun-falls-16-6740521",
       "publishedAt": "2026-12-29T01:57:28.000Z",
       "summary": "",
       "image": "https://dam.mediacorp.sg/image/upload/s---auxhJ4y--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T015728Z_1_LYNXMPEMBS032_RTROPTP_3_HKEX-TRADING.JPG?itok=Cv0AK08F",
       "sourceId": "cna-business"
     },
     {
-      "id": "cna-business-Nlcm4tNjc0MDUxMQ-3",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Oil edges up as Hormuz attacks stoke supply concern",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/oil-edges-up-hormuz-attacks-stoke-supply-concern-6740511",
-      "publishedAt": "2026-12-29T01:44:44.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--6EAB-3Ch--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T014404Z_1_LYNXMPEMBS02W_RTROPTP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG?itok=pqbFGLVN",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-VudHMtNjc0MDQzMQ-4",
-      "region": "asean",
-      "kind": "headline",
-      "title": "UK watchdog tells consumers not to share bank details with AI agents",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431",
-      "publishedAt": "2026-12-29T00:06:48.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--zWjyxesy--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T013648Z_3_LYNXMPEMBS00E_RTROPTP_3_BRITAIN-BANKS-MOTOR-FINANCE.JPG?itok=HtKAKNSS",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-bWVudC02NzQwMzkx-5",
-      "region": "asean",
-      "kind": "headline",
-      "title": "US judge closes Musk, Tesla fund created through SEC settlement",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-6740391",
-      "publishedAt": "2026-12-28T23:33:51.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--dEfDgAKA--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T233253Z_2_LYNXMPEMBR1PV_RTROPTP_3_USA-TRUMP.JPG?itok=eCm-rwNS",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-dHJvbC02NzQwMzUx-6",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-pay-up-control-6740351",
-      "publishedAt": "2026-12-28T22:23:02.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--k6OGDaHM--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T222245Z_1_LYNXMPEMBR1NW_RTROPTP_3_GOODMAN-GRP-NEXTDC-OFFER.JPG?itok=3q4vTRCC",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-bmVzcy02NzM3NDQ2-7",
-      "region": "asean",
-      "kind": "headline",
-      "title": "The three generations of women behind Singapore’s iconic snack brand Tai Sun",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/luxury/people/tai-sun-singapore-snack-brand-family-business-6737446",
-      "publishedAt": "2026-12-28T21:54:10.000Z",
-      "summary": "What began with Han Yew Lang and her husband roasting peanuts at home has grown into an international snack business. Six decades later, she still goes to work alongside her daughter and granddaughter.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--mDbQbsSm--/c_crop,h_1125,w_2000,x_0,y_49/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/sandy-lim-han-yew-lang-and-esther-loo-tai-sun.jpg?itok=jUoMxK7a",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-RhY2stNjc0MDMwMQ-8",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301",
-      "publishedAt": "2026-12-28T21:16:00.000Z",
-      "summary": "Trading volume is typically light during the week between Christmas and New Year's Day, which can lead to heightened volatility.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--g06GZejm--/c_crop,h_449,w_799,x_1,y_84/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T184100Z_1_LYNXMPEMBR1J3_RTROPTP_3_CUBA-CRISIS-USA.JPG?itok=xuHdRMs9",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-tc2F5LTY3NDAxMjE-9",
-      "region": "asean",
-      "kind": "headline",
-      "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
-      "publishedAt": "2026-12-28T17:16:57.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--XVwrNr3M--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T171657Z_2_LYNXMPEMBR1FN_RTROPTP_3_TELECOM-ITALITA-RESULTS.JPG?itok=njur9kR7",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-Nob3ctNjc0MDEwNg-10",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-      "publishedAt": "2026-12-28T17:07:31.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--61QIhUzh--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T204924Z_6_LYNXMPEMBR1F8_RTROPTP_3_AI-SAFETY.JPG?itok=D9KwSTrw",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-c2F5cy02NzQwMDgx-11",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/polymarket-bets-placed-us-strikes-cuba-report-says-6740081",
-      "publishedAt": "2026-12-28T16:48:18.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--KTrQlPA7--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T193501Z_3_LYNXMPEMBR1EG_RTROPTP_3_USA-PREDICTION-MARKETS.JPG?itok=TzB1N1B2",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-0YWNrLTY3Mzk4NzY-12",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Rosstat delays key economic data publication again after October cyberattack",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
-      "publishedAt": "2026-12-28T14:09:29.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--C8JamrX_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T141423Z_2_LYNXMPEMBR137_RTROPTP_3_RUSSIA-STATISTICS.JPG?itok=bPIbYcnL",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-hY2tzLTY3Mzk1ODY-13",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Global banks focusing tech resources on cyber defences as AI fuels hacking threats",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/global-banks-cyber-defences-ai-cyberattacks-6739586",
-      "publishedAt": "2026-12-28T11:03:00.000Z",
-      "summary": "Some banks have described their companies' cyber defence budgets as virtually unlimited, as firms scramble to protect themselves from cyberattacks.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--N1kNwPFp--/c_crop,h_449,w_799,x_1,y_70/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T170058Z_1_LYNXMPEMBR1ES_RTROPTP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG?itok=Xp0nElp4",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-1lcnMtNjczOTU5MQ-14",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/explainer-ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-6739591",
-      "publishedAt": "2026-12-28T11:02:20.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--RypxLcNG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T110420Z_3_LYNXMPEMBR0P7_RTROPTP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG?itok=PsT3w9to",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-o1eTF6Nmt6enhybw-15",
+      "id": "bbc-business-o1eTF6Nmt6enhybw-25",
       "region": "global",
       "kind": "headline",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -249,19 +369,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-bGlvbi02NzM5MzU2-16",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-      "publishedAt": "2026-12-28T08:30:47.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--jVM89Qvh--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T164312Z_2_LYNXMPEMBR0FU_RTROPTP_3_PRYSMIAN-RESULTS.JPG?itok=Iuub1hxY",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "bbc-business-I0Z2d3NzlwMnF2bw-17",
+      "id": "bbc-business-I0Z2d3NzlwMnF2bw-26",
       "region": "global",
       "kind": "headline",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -273,55 +381,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cna-business-Vla3MtNjczOTMzMQ-18",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Global equity funds draw largest weekly inflow in five weeks",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-6739331",
-      "publishedAt": "2026-12-28T08:05:53.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--aiZ9oESb--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T080553Z_1_LYNXMPEMBR0EV_RTROPTP_3_USA-STOCKS.JPG?itok=sGjc5MQi",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-kZW50LTY3MzkyOTE-19",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291",
-      "publishedAt": "2026-12-28T07:35:51.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--DzDaNwVB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T073551Z_1_LYNXMPEMBR0DV_RTROPTP_3_CYBERSECURITY-PHP.JPG?itok=c5wFU42D",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-1iZXItNjczOTI1Ng-20",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Swisscom CEO says cyberattacks have surged since late September",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/swisscom-ceo-says-cyberattacks-have-surged-late-september-6739256",
-      "publishedAt": "2026-12-28T07:17:38.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--PYXC4d4t--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T071738Z_1_LYNXMPEMBR0D1_RTROPTP_3_SWISSCOM-OUTAGE.JPG?itok=_e5RGlQU",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cna-business-pb25zLTY3MzkyMzY-21",
-      "region": "asean",
-      "kind": "headline",
-      "title": "Philippines extends pork import ban, allows limited exemptions",
-      "publisher": "CNA",
-      "url": "https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
-      "publishedAt": "2026-12-28T06:45:50.000Z",
-      "summary": "",
-      "image": "https://dam.mediacorp.sg/image/upload/s--7aacJnoq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T064908Z_1_LYNXMPEMBR0BS_RTROPTP_3_CHRISTMAS-SEASON-PHILIPPINES.JPG?itok=3cQaZIm3",
-      "sourceId": "cna-business"
-    },
-    {
-      "id": "cnbc-economy-9tLTIwMjYuaHRtbA-22",
+      "id": "cnbc-economy-9tLTIwMjYuaHRtbA-27",
       "region": "global",
       "kind": "headline",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -333,7 +393,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-Z3eXk5MDgweDJtbw-23",
+      "id": "bbc-business-Z3eXk5MDgweDJtbw-28",
       "region": "global",
       "kind": "headline",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -345,7 +405,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "cnbc-economy-taW52ZXN0Lmh0bWw-24",
+      "id": "cnbc-economy-taW52ZXN0Lmh0bWw-29",
       "region": "global",
       "kind": "headline",
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
@@ -357,7 +417,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bdcb-press-tcDhkYzZoZzNudjg-25",
+      "id": "bdcb-press-tcDhkYzZoZzNudjg-30",
       "region": "brunei",
       "kind": "official",
       "title": "Successful Issuance of BDCB Islamic Bills 278th Series",
@@ -369,7 +429,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bbc-business-Nxamp2dnFrMHpxbw-26",
+      "id": "bbc-business-Nxamp2dnFrMHpxbw-31",
       "region": "global",
       "kind": "headline",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -381,7 +441,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-YwcnJxNWdueHBybw-27",
+      "id": "bbc-business-YwcnJxNWdueHBybw-32",
       "region": "global",
       "kind": "headline",
       "title": "Historic Paris BHV department store closes after 170 years",
@@ -393,7 +453,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-F2ZzJ5OGx6OXBkbw-28",
+      "id": "bbc-business-F2ZzJ5OGx6OXBkbw-33",
       "region": "global",
       "kind": "headline",
       "title": "Record rush to court before no-fault evictions ended",
@@ -405,7 +465,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-s5ZGRseDFnbno1bw-29",
+      "id": "bbc-business-s5ZGRseDFnbno1bw-34",
       "region": "global",
       "kind": "headline",
       "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -417,7 +477,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-FnbGxrcnBqNDA3bw-30",
+      "id": "bbc-business-FnbGxrcnBqNDA3bw-35",
       "region": "global",
       "kind": "headline",
       "title": "The parkour coach helping children find their courage",
@@ -429,7 +489,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-Z5MDA5Mzl5OHlkbw-31",
+      "id": "bbc-business-Z5MDA5Mzl5OHlkbw-36",
       "region": "global",
       "kind": "headline",
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -441,7 +501,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-zOXd3bDJrcXZ5cW8-32",
+      "id": "bbc-business-zOXd3bDJrcXZ5cW8-37",
       "region": "global",
       "kind": "headline",
       "title": "Watch: Are Boxing Day sales as popular as they used to be?",
@@ -453,7 +513,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-M1eTE5dmx4OHZwbw-33",
+      "id": "bbc-business-M1eTE5dmx4OHZwbw-38",
       "region": "global",
       "kind": "headline",
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -465,19 +525,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-ZuOXJubnp4M2Vlbw-34",
-      "region": "global",
-      "kind": "headline",
-      "title": "Are influencers changing the way we see car boot sales?",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T07:11:56.000Z",
-      "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce7a/live/3da37460-ea58-11f1-89b9-f318b11567ea.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-l4MjJueThwanBubw-35",
+      "id": "bbc-business-l4MjJueThwanBubw-39",
       "region": "global",
       "kind": "headline",
       "title": "China warns of global economic chaos over US chip law",
@@ -489,19 +537,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-EyZDk2dzVqcmxkbw-36",
-      "region": "global",
-      "kind": "headline",
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T08:19:46.000Z",
-      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-01eXl4cXk3bnJ3bw-37",
+      "id": "bbc-business-01eXl4cXk3bnJ3bw-40",
       "region": "global",
       "kind": "headline",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -513,7 +549,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-FkcnJkNjQydjM2bw-38",
+      "id": "bbc-business-FkcnJkNjQydjM2bw-41",
       "region": "global",
       "kind": "headline",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -525,7 +561,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-JwZGR2anB5eDUwbw-39",
+      "id": "bbc-business-JwZGR2anB5eDUwbw-42",
       "region": "global",
       "kind": "headline",
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -537,7 +573,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-dyNTVtNmozNXI5bw-40",
+      "id": "bbc-business-dyNTVtNmozNXI5bw-43",
       "region": "global",
       "kind": "headline",
       "title": "US and China agree to extend trade truce by six months",
@@ -549,7 +585,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-VuNDQybGwwbWdtbw-41",
+      "id": "bbc-business-VuNDQybGwwbWdtbw-44",
       "region": "global",
       "kind": "headline",
       "title": "Giant airship company goes into administration",
@@ -561,7 +597,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-1uNDR2OGpuZHF2bw-42",
+      "id": "bbc-business-1uNDR2OGpuZHF2bw-45",
       "region": "global",
       "kind": "headline",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -573,7 +609,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bdcb-press-wNHBkcHg5NWJ5emE-43",
+      "id": "bdcb-press-wNHBkcHg5NWJ5emE-46",
       "region": "brunei",
       "kind": "official",
       "title": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across The Financial Sector",
@@ -585,7 +621,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-2Z3FjeHJ0d21odDA-44",
+      "id": "bdcb-press-2Z3FjeHJ0d21odDA-47",
       "region": "brunei",
       "kind": "official",
       "title": "Brunei Darussalam's New Family Banknotes Series Receives International Recognition",
@@ -597,7 +633,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "cnbc-economy-vdmVtYmVyLmh0bWw-45",
+      "id": "cnbc-economy-vdmVtYmVyLmh0bWw-48",
       "region": "global",
       "kind": "headline",
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -609,7 +645,7 @@
       "sourceId": "cnbc-economy"
     },
     {
-      "id": "bbc-business-ZwMzN3MHhrdncxbw-46",
+      "id": "bbc-business-ZwMzN3MHhrdncxbw-49",
       "region": "global",
       "kind": "headline",
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -621,7 +657,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-E2MjJtanJ4eHJkbw-47",
+      "id": "bbc-business-E2MjJtanJ4eHJkbw-50",
       "region": "global",
       "kind": "headline",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -633,7 +669,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-0yMDBwNzRwcTNlbw-48",
+      "id": "bbc-business-0yMDBwNzRwcTNlbw-51",
       "region": "global",
       "kind": "headline",
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -645,7 +681,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bbc-business-hqMDA0ZHJ2cWoybw-49",
+      "id": "bbc-business-hqMDA0ZHJ2cWoybw-52",
       "region": "global",
       "kind": "headline",
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -657,7 +693,7 @@
       "sourceId": "bbc-business"
     },
     {
-      "id": "bdcb-press-oZ2N2a2VueHk2ZTE-50",
+      "id": "bdcb-press-oZ2N2a2VueHk2ZTE-53",
       "region": "brunei",
       "kind": "official",
       "title": "Business Sentiment Index (BSI) For Brunei Darussalam for October 2026",
@@ -669,7 +705,7 @@
       "sourceId": "bdcb-press"
     },
     {
-      "id": "bdcb-press-jZG53NGRmcW5jdjA-51",
+      "id": "bdcb-press-jZG53NGRmcW5jdjA-54",
       "region": "brunei",
       "kind": "official",
       "title": "BDCB Holds Industry Dialogue on The White Paper on Islamic Finance Strategies for Brunei Darussalam 2026 - 2030",
@@ -679,42 +715,6 @@
       "summary": "",
       "image": "",
       "sourceId": "bdcb-press"
-    },
-    {
-      "id": "bbc-business-cwNzQwbWs1OXlkbw-52",
-      "region": "global",
-      "kind": "headline",
-      "title": "Why TV prices are beating inflation",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:01:37.000Z",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-1keHhya3k3eHBlbw-53",
-      "region": "global",
-      "kind": "headline",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T15:02:11.000Z",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-      "sourceId": "bbc-business"
-    },
-    {
-      "id": "bbc-business-txNjZyMzRtOXowbw-54",
-      "region": "global",
-      "kind": "headline",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T14:38:28.000Z",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "sourceId": "bbc-business"
     },
     {
       "id": "bdcb-press-kYXg2M3BrbjJmaDA-55",
